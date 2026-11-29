@@ -70,6 +70,18 @@ with st.container(key="kopf"):
     st.title("🏞️ Einzugsgebiete: wohin führt ein Abstieg?")
 st.markdown(T.EINLEITUNG)
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/abstieg-einzugsgebiete-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Von einer Startlösung aus geht ein **Abstieg** Schritt für Schritt zum besten Nachbarn, solange dieser besser ist. Er endet in einem **lokalen Optimum**: einer Lösung, die kein Nachbar mehr übertrifft. Alle Starts, die im selben Optimum enden, bilden dessen **Einzugsgebiet**, so wie das Land, dessen Regen in dieselbe Senke fließt. Der **Erfolg** ist der Anteil der Starts, die in einem besten Optimum enden.
+
+Die Demo zählt das für Rundtouren und das NK-Modell vollständig aus und zeigt bei den Rundtouren, dass der Erfolg zwischen Aufgaben gleicher Größe weit auseinanderliegen kann, obwohl ihre Rauigkeitszahl dieselbe ist. Alle Aufgaben sind erfunden. Vollständig gezählt wird nur für kleine Aufgaben; bei den Rundtouren gibt es dort wenige Optima, beim NK-Modell je nach Einstellung von wenigen bis zu sehr vielen.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/abstieg-einzugsgebiete-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 
 with st.expander("So funktionieren Abstieg und Einzugsgebiet", expanded=True):
     st.markdown(T.SO_FUNKTIONIERT)
@@ -278,11 +290,30 @@ st.markdown(T.GRENZEN)
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/abstieg-einzugsgebiete-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind Zustände mit je einer Menge von Nachbarn und einem Wert (kleiner ist besser). Gesucht ist, wohin der steilste Abstieg von jedem Start führt und welcher Anteil der Starts ein bestes Optimum erreicht. Die folgenden Symbole ergänzen die Tabelle in der Formulierung unten.
+
+| Symbol | Bedeutung |
+|---|---|
+| $m_{\text{eff}}$ | effektive Zahl der Optima |
+| $P_k$ | Wahrscheinlichkeit, dass mindestens einer von $k$ Zufallsstarts ein bestes Optimum erreicht |
+| $V(x)$ | Menge der strikt besseren Nachbarn von $x$ |
+| $P(x)$ | Wahrscheinlichkeit, von $x$ aus mit der Regel „zufällig verbessernd“ ein globales Optimum zu erreichen |
+| $S$, $f_1$, $f_2$ | Zahl der verschiedenen Endpunkte einer Stichprobe, davon genau einmal bzw. genau zweimal gefundene |
+| $\hat S$ | Schätzung Chao 1 für die Zahl der Optima |
+| $s$ | Zahl der Schritte eines Abstiegs |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/abstieg-einzugsgebiete-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(T.FORMELN)
 
 st.markdown("---")
 st.caption(
     "Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – "
     "Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). "
-    "Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html)."
+    "Mehr zur Reihe: [Landschaften: Rauigkeit bis Verfahrenswahl](https://sebastianhanisch.net/konzepte-landschaften-einstellung-vergleich.html)."
 )

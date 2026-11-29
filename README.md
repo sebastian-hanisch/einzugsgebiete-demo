@@ -1,7 +1,6 @@
 # Einzugsgebiete: wohin führt ein Abstieg? – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-einzugsgebiete-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-einzugsgebiete-demo.streamlit.app/)**
 
 Zweites Stück der Reihe **„Landschaften, Einstellung und Vergleich“** (Bereich Optimierung, Feld „Metaheuristiken und Suche“) in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Der Vorgänger `landschaft-messen-demo` misst die Rauigkeit einer Landschaft als eine Zahl und zeigt, dass diese Zahl auf der Rundtour für alle aufgezählten Instanzen gleicher Größe gleich ist. Diese Demo hebt die Annahme „eine Zahl für die ganze Landschaft beschreibt die Instanz“ auf: Sie zählt, **wohin ein Abstieg führt**, und findet zwischen Instanzen mit gleicher Rauigkeit sehr verschiedene Erfolge.
 
@@ -257,4 +256,4 @@ Gebaut mit Streamlit, Plotly und NumPy.
 
 ---
 
-Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html).
+Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zur Reihe: [Landschaften: Rauigkeit bis Verfahrenswahl](https://sebastianhanisch.net/konzepte-landschaften-einstellung-vergleich.html).

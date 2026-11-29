@@ -8,7 +8,8 @@ wie oft ein Abstieg das Beste findet: das ist der **Erfolg** eines Abstiegs. Die
 
 Zweites Stück der Reihe „Landschaften, Einstellung und Vergleich“. Der Vorgänger misst die Rauigkeit als eine Zahl, die auf der Rundtour für
 alle Instanzen gleicher Größe gleich ist; hier steht, was diese Zahl nicht sieht. Alle Instanzen sind erfunden (von Hand gesetzt oder
-Zufallszahlen), es gibt keine reale Datenquelle. Weiter unten: fünf Abschnitte **🔬 Experiment**, ein sechstes Experiment im Expander
+Zufallszahlen), es gibt keine reale Datenquelle. Direkt unter dieser Einleitung: der Expander **💬 In einfachen Worten** für den Einstieg ohne
+Vorkenntnisse. Weiter unten: fünf Abschnitte **🔬 Experiment**, ein sechstes Experiment im Expander
 **Die Regel ändert die Gebiete**, der Abschnitt **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
 """
 
