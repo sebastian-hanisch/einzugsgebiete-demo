@@ -201,7 +201,7 @@ Weitere Grenzen:
 
 ## Tests
 
-**327 Tests** (`pytest --collect-only -q tests`), Laufzeit lokal rund 250 Sekunden mit zwei Prozessen (eine Messung unter Last, nicht im Test). Keine Mutationstests.
+**332 Tests** (`pytest --collect-only -q tests`), Laufzeit lokal rund 250 Sekunden mit zwei Prozessen (eine Messung unter Last, nicht im Test). Keine Mutationstests.
 
 | Datei | Tests | Inhalt |
 |---|---|---|

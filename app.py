@@ -9,6 +9,11 @@ Lauffähig mit: streamlit run app.py
 
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
+import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import ezg_basins as G
 import ezg_constants as C
 import ezg_evaluation as ev
@@ -17,9 +22,8 @@ import ezg_presets as P
 import ezg_scenario as S
 import ezg_texts as T
 import ezg_visualization as V
-import modul_frisch
 
-modul_frisch.aktualisieren(__file__)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 st.set_page_config(page_title="Einzugsgebiete: wohin führt ein Abstieg? – Sebastian Hanisch", layout="wide")
 
